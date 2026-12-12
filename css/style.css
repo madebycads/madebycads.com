@@ -71,7 +71,8 @@ main {
   gap: 0.5rem;
 }
 
-.filter-buttons button {
+.filter-buttons button,
+.back-to-projects {
   padding: 0.5rem 0.75rem;
   color: inherit;
   background: #fff;
@@ -79,6 +80,11 @@ main {
   border-radius: 0.25rem;
   cursor: pointer;
   font: inherit;
+}
+
+.back-to-projects {
+  display: inline-block;
+  text-decoration: none;
 }
 
 .filter-buttons button[aria-pressed="true"] {
