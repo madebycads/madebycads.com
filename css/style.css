@@ -147,21 +147,18 @@ main {
 }
 
 @media (max-width: 600px) {
-  body {
-    display: block;
-  }
-
   .sidebar {
-    width: 100%;
-    padding: 1rem 1.5rem;
+    width: 130px;
+    padding: 1rem 0.75rem;
   }
 
   .brand {
     margin-bottom: 1rem;
   }
 
-  .sidebar nav {
-    flex-direction: row;
-    flex-wrap: wrap;
+  main {
+    min-width: 0;
+    padding: 1rem;
+    overflow-wrap: anywhere;
   }
 }
