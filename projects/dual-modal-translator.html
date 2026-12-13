@@ -17,9 +17,33 @@
       <a href="../contact.html">Contact</a>
     </nav>
   </details>
-  <main>
+  <main class="project-detail">
     <a class="back-to-projects" href="../projects.html" aria-label="Back to Projects">&#8592;</a>
     <h1>Dual Modal Translator</h1>
+    <p>This was my senior high school capstone project. It started as an idea for a sign language robot, but we eventually changed it into a physical device that could translate both Filipino Sign Language and speech into text.</p>
+
+    <p>The device is designed to help hearing and non-hearing individuals communicate using a single device. It has two displays, a camera on the signer’s side, and a microphone on the speaker’s side. Both inputs are displayed on the two screens so that each person can follow the conversation.</p>
+
+    <h2>How It Works</h2>
+
+    <p>The video feed is processed using MediaPipe to extract keypoints. The program then uses these keypoints to analyze hand shape and position for sign recognition. Meanwhile, the microphone captures speech and converts it into text. Both recognized signs and transcribed speech are displayed on the two screens.</p>
+
+    <h2>Development Challenges</h2>
+
+    <p>The project took several months to develop, and getting sign recognition to work reliably was one of my biggest challenges.</p>
+
+    <p>At first, the program could recognize static signs really well. However, I later realized that the results were inconsistent when tested with other people.</p>
+
+    <p>I experimented with several approaches to improve recognition. I initially used CNN and LSTM models, but I couldn’t achieve the accuracy I wanted. I eventually switched to a simpler method that measured the distances of different keypoints in the hands, normalized them, and then compared them with previously recorded values.</p>
+
+    <p>I simplified the process further by calculating the flexion angle of each finger. I also separated the detection process into two parts: hand shape and hand position.</p>
+
+    <p>For dynamic signs, I developed a way to recognize them by combining sequences of different static hand positions.</p>
+
+    <h2>Hardware</h2>
+
+    <p>The device uses a Raspberry Pi 5 (4gb). I designed and built its housing using 3D printing, with the two displays, camera, microphone, and other electronic components housed inside.</p>
+
   </main>
 </body>
 </html>

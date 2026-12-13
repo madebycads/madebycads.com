@@ -17,9 +17,21 @@
       <a href="../contact.html">Contact</a>
     </nav>
   </details>
-  <main>
+  <main class="project-detail">
     <a class="back-to-projects" href="../projects.html" aria-label="Back to Projects">&#8592;</a>
     <h1>Traffic Counter</h1>
+    <p>I developed this Python program for our Traffic and Highway project to 
+      help automate vehicle counting from recorded road footage. It uses a YOLO 
+      object detection model to identify vehicles in each frame.</p>
+    <p>Each detected vehicle is assigned a unique ID so it can be tracked. 
+      I also placed a counting line across the video, which registers a vehicle 
+      whenever it crosses the line.</p>
+
+    <p>I also built a web-based interface using Flask, where I can manually assign 
+      vehicle categories, verify existing detections, and remove duplicates.</p>
+
+    <p>It probably would’ve been way easier and faster to just manually count all of 
+      the vehicles, but it was a fun little project.</p>
   </main>
 </body>
 </html>
