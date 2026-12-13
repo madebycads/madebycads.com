@@ -74,7 +74,8 @@ main {
 }
 
 .filter-buttons button,
-.back-to-projects {
+.back-to-projects,
+.project-action {
   padding: 0.5rem 0.75rem;
   color: inherit;
   background: #fff;
@@ -84,9 +85,24 @@ main {
   font: inherit;
 }
 
-.back-to-projects {
+.back-to-projects,
+.project-action {
   display: inline-block;
   text-decoration: none;
+}
+
+.project-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.project-action-icon {
+  font-size: 0.75em;
+}
+
+.project-action:hover {
+  background: #f3f3f3;
 }
 
 .filter-buttons button[aria-pressed="true"] {
