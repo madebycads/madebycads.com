@@ -148,6 +148,10 @@ main {
 }
 
 .project-action-icon {
+  font-size: 0.75em;
+}
+
+.project-action-folder-icon {
   width: 1.2rem;
   height: 1.2rem;
   flex-shrink: 0;
