@@ -233,6 +233,14 @@ main {
   max-width: 75ch;
   font-size: 1.2rem;
 }
+.project-detail img {
+  max-width: 75ch;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
 
 .project-detail .project-date {
   color: #555;
