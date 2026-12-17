@@ -239,6 +239,13 @@ main {
   padding: 1rem;
 }
 
+.project-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
 .project-card h2 {
   margin: 0;
   font-size: 1.1rem;
@@ -249,6 +256,8 @@ main {
 }
 
 .project-card .project-category {
+  flex-shrink: 0;
+  margin: 0;
   color: #555;
   font-size: 0.9rem;
 }
